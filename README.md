@@ -1,16 +1,21 @@
-## Hi there 👋
+# 你好，我是张念祖 👋
 
-<!--
-**zoo-2026/zoo-2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 关于我
+- 🎓 沈阳工业大学 智能科学与技术专业 2026届毕业生
+- 💻 技术栈：Python, PyTorch, SQL, 计算机视觉
+- 🌱 目前正在做：基于ResNet18的植物病虫害识别系统（毕业设计）
+- 🎯 求职方向：计算机视觉算法工程师、人工智能开发工程师
 
-Here are some ideas to get you started:
+## 技能树
+- 编程语言：Python ⭐⭐⭐⭐, SQL ⭐⭐⭐
+- 深度学习框架：PyTorch ⭐⭐⭐
+- 工具：Git, GitHub, Jupyter Notebook
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 正在更新
+- [ ] 
+- [ ] 
+- [ ] 
+
+## 联系我
+- 📧 邮箱：18340248669@163.com
+- 💼 简历：可通过邮箱获取我的最新简历
